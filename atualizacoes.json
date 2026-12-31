@@ -1,0 +1,54 @@
+{
+  "formato": 1,
+  "aplicativo": "ClipRush TV",
+  "estado": "rascunho_nao_publicado",
+  "geradoEm": "2026-12-31T04:42:37.722145+00:00",
+  "enderecoBase": null,
+  "plataformas": {
+    "tv": {
+      "plataforma": "tv",
+      "rotulo": "TV (Android TV / Google TV / Fire TV)",
+      "pacote": null,
+      "versao": null,
+      "versionCode": null,
+      "arquivo": null,
+      "url": null,
+      "tamanhoBytes": null,
+      "sha256": null,
+      "assinaturaSha256": null,
+      "obrigatoria": false,
+      "publicadoEm": null,
+      "notas": "Ainda não publicado neste endereço."
+    },
+    "windows": {
+      "plataforma": "windows",
+      "rotulo": "Computador (Windows)",
+      "pacote": null,
+      "versao": null,
+      "versionCode": null,
+      "arquivo": null,
+      "url": null,
+      "tamanhoBytes": null,
+      "sha256": null,
+      "assinaturaSha256": null,
+      "obrigatoria": false,
+      "publicadoEm": null,
+      "notas": "Ainda não publicado neste endereço."
+    },
+    "celular": {
+      "plataforma": "celular",
+      "rotulo": "Celular (Android)",
+      "pacote": null,
+      "versao": null,
+      "versionCode": null,
+      "arquivo": null,
+      "url": null,
+      "tamanhoBytes": null,
+      "sha256": null,
+      "assinaturaSha256": null,
+      "obrigatoria": false,
+      "publicadoEm": null,
+      "notas": "Ainda não publicado neste endereço."
+    }
+  }
+}
