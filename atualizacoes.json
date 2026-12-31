@@ -1,24 +1,24 @@
 {
   "formato": 1,
   "aplicativo": "ClipRush TV",
-  "estado": "rascunho_nao_publicado",
-  "geradoEm": "2026-12-31T04:42:37.722145+00:00",
-  "enderecoBase": null,
+  "estado": "publicado",
+  "geradoEm": "2026-12-31T18:20:31.071674+00:00",
+  "enderecoBase": "https://cliprushtv.github.io",
   "plataformas": {
     "tv": {
       "plataforma": "tv",
       "rotulo": "TV (Android TV / Google TV / Fire TV)",
-      "pacote": null,
-      "versao": null,
-      "versionCode": null,
-      "arquivo": null,
-      "url": null,
-      "tamanhoBytes": null,
-      "sha256": null,
-      "assinaturaSha256": null,
+      "pacote": "com.cliprush.tvbox.lab",
+      "versao": "1.2.0-lab.15-integracao",
+      "versionCode": 22,
+      "arquivo": "cliprushtv.apk",
+      "url": "https://cliprushtv.github.io/tv/cliprushtv.apk",
+      "tamanhoBytes": 1721371,
+      "sha256": "14034c18e9312d753ded1738dd3587c78e431c95af6e5646ae8e081489b5288b",
+      "assinaturaSha256": "51ec451b9ff1342fd6b95f94f782cd9a92e982eb7fe861a6ee60829477a5409b",
       "obrigatoria": false,
-      "publicadoEm": null,
-      "notas": "Ainda não publicado neste endereço."
+      "publicadoEm": "2026-12-31T18:20:31.071674+00:00",
+      "notas": "Atualização automática pelo site."
     },
     "windows": {
       "plataforma": "windows",
@@ -38,17 +38,17 @@
     "celular": {
       "plataforma": "celular",
       "rotulo": "Celular (Android)",
-      "pacote": null,
-      "versao": null,
-      "versionCode": null,
-      "arquivo": null,
-      "url": null,
-      "tamanhoBytes": null,
-      "sha256": null,
-      "assinaturaSha256": null,
+      "pacote": "com.cliprush.tvbox.lab.celular",
+      "versao": "1.2.0-lab.15-celular",
+      "versionCode": 22,
+      "arquivo": "cliprushtv-celular.apk",
+      "url": "https://cliprushtv.github.io/celular/cliprushtv-celular.apk",
+      "tamanhoBytes": 1665960,
+      "sha256": "55dd5600b6d2c5bf33c9b9ac91f15c45694e17320bec076f0a9052622685c2b5",
+      "assinaturaSha256": "51ec451b9ff1342fd6b95f94f782cd9a92e982eb7fe861a6ee60829477a5409b",
       "obrigatoria": false,
-      "publicadoEm": null,
-      "notas": "Ainda não publicado neste endereço."
+      "publicadoEm": "2026-12-31T18:20:31.071674+00:00",
+      "notas": "Atualização automática pelo site."
     }
   }
 }
