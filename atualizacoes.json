@@ -2,7 +2,7 @@
   "formato": 1,
   "aplicativo": "ClipRush TV",
   "estado": "publicado",
-  "geradoEm": "2026-12-31T20:45:14Z",
+  "geradoEm": "2026-12-31T21:01:21Z",
   "enderecoBase": "https://cliprushtv.github.io",
   "plataformas": {
     "tv": {
@@ -24,16 +24,16 @@
       "plataforma": "windows",
       "rotulo": "Computador (Windows)",
       "pacote": "com.cliprush.tv.windows",
-      "versao": "2026-12-27.100",
-      "versionCode": 100,
-      "arquivo": "ClipRushTV-windows-100.zip",
-      "url": "https://cliprushtv.github.io/windows/ClipRushTV-windows-100.zip",
-      "tamanhoBytes": 1114161,
-      "sha256": "3d947265e0e48d8e0f14fd8cefa3002b78baec3691ecd7b9d3e61542feb86c64",
+      "versao": "2026-12-27.101",
+      "versionCode": 101,
+      "arquivo": "ClipRushTV-windows-101.zip",
+      "url": "https://cliprushtv.github.io/windows/ClipRushTV-windows-101.zip",
+      "tamanhoBytes": 1114313,
+      "sha256": "4bb4b192770e07d7a92ca9720480c9a55b75cf897e226f9ed61641f82cb8a0ae",
       "assinaturaSha256": null,
       "obrigatoria": false,
-      "publicadoEm": "2026-12-31T20:45:14Z",
-      "notas": "Canais rapidos: sniff slate/TS, corrida com sonda, score persistente, failover todas fontes, prewarm reaproveitado."
+      "publicadoEm": "2026-12-31T21:01:21Z",
+      "notas": "Canais: direta primeiro, transcode reserva, sonda/cache corrigidos, todas as fontes."
     },
     "celular": {
       "plataforma": "celular",
