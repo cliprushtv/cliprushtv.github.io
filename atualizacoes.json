@@ -2,7 +2,7 @@
   "formato": 1,
   "aplicativo": "ClipRush TV",
   "estado": "publicado",
-  "geradoEm": "2026-12-31T19:12:19Z",
+  "geradoEm": "2026-12-31T19:32:56Z",
   "enderecoBase": "https://cliprushtv.github.io",
   "plataformas": {
     "tv": {
@@ -24,16 +24,16 @@
       "plataforma": "windows",
       "rotulo": "Computador (Windows)",
       "pacote": "com.cliprush.tv.windows",
-      "versao": "2026-12-27.97",
-      "versionCode": 97,
-      "arquivo": "ClipRushTV-windows-97.zip",
-      "url": "https://cliprushtv.github.io/windows/ClipRushTV-windows-97.zip",
-      "tamanhoBytes": 1109967,
-      "sha256": "b1f59560d805534cc8b2238b81dec2769396153ac36831389bb2fc44f83d9d32",
+      "versao": "2026-12-27.98",
+      "versionCode": 98,
+      "arquivo": "ClipRushTV-windows-98.zip",
+      "url": "https://cliprushtv.github.io/windows/ClipRushTV-windows-98.zip",
+      "tamanhoBytes": 1112996,
+      "sha256": "e408443680ca86262753a95411baeabbbc712c43b4e33d142cb28afdffa6008d",
       "assinaturaSha256": null,
       "obrigatoria": false,
-      "publicadoEm": "2026-12-31T19:12:19Z",
-      "notas": "Atualização automática pelo site."
+      "publicadoEm": "2026-12-31T19:32:56Z",
+      "notas": "Atualizacao automatica pelo site; fecha e reabre sozinho."
     },
     "celular": {
       "plataforma": "celular",
