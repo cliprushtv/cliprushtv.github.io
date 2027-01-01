@@ -2,23 +2,23 @@
   "formato": 1,
   "aplicativo": "ClipRush TV",
   "estado": "publicado",
-  "geradoEm": "2026-12-31T22:29:27Z",
+  "geradoEm": "2027-01-01T00:54:38Z",
   "enderecoBase": "https://cliprushtv.github.io",
   "plataformas": {
     "tv": {
       "plataforma": "tv",
       "rotulo": "TV (Android TV / Google TV / Fire TV)",
       "pacote": "com.cliprush.tvbox.lab",
-      "versao": "1.2.0-lab.18-sinopse",
-      "versionCode": 25,
+      "versao": "1.2.0-lab.23-slate-ciclo",
+      "versionCode": 30,
       "arquivo": "cliprushtv.apk",
       "url": "https://cliprushtv.github.io/tv/cliprushtv.apk",
-      "tamanhoBytes": 1775994,
-      "sha256": "356cd0374621e8cd5ad714a2fbbfb3e9cb3bde5be74dd7ccd4b358316ba4c226",
+      "tamanhoBytes": 1765713,
+      "sha256": "572a944b885add07453e8ebdeb7c1488b2a9436d9bb53fcf04e9836d2a8aa3f0",
       "assinaturaSha256": "51ec451b9ff1342fd6b95f94f782cd9a92e982eb7fe861a6ee60829477a5409b",
       "obrigatoria": false,
-      "publicadoEm": "2026-12-31T19:24:00-05:00",
-      "notas": "Sinopse/historia real em PT-BR no detalhe (botao Sinopse sempre, busca sob demanda JustWatch BR + Wikipedia PT, cache no aparelho), ano/genero/elenco/backdrop reais, mensagem honesta sem inventar."
+      "publicadoEm": "2027-01-01T00:54:38.598376+00:00",
+      "notas": "Failover de canal corrigido: slate (MP4/TS curto) detectado e trocado de fonte sem repetir na mesma abertura, fontes mortas tentadas antes de fechar, cache do WebView limpo ao atualizar. Canal ao vivo provado na TV fisica."
     },
     "windows": {
       "plataforma": "windows",
@@ -52,10 +52,10 @@
     }
   },
   "pacote": "com.cliprush.tvbox.lab",
-  "versionCode": 25,
-  "versionName": "1.2.0-lab.18-sinopse",
-  "sha256": "356cd0374621e8cd5ad714a2fbbfb3e9cb3bde5be74dd7ccd4b358316ba4c226",
-  "tamanho": 1775994,
+  "versionCode": 30,
+  "versionName": "1.2.0-lab.23-slate-ciclo",
+  "sha256": "572a944b885add07453e8ebdeb7c1488b2a9436d9bb53fcf04e9836d2a8aa3f0",
+  "tamanho": 1765713,
   "apk": "tv/cliprushtv.apk",
-  "notas": "Sinopse/historia real em PT-BR nas tres versoes."
+  "notas": "Failover de canal corrigido e sinopse real em PT-BR."
 }
